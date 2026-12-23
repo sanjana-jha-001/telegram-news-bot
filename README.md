@@ -1,6 +1,11 @@
 # 📰 Telegram Daily News Bot
 
-Automated multi-user Telegram news bot powered by public RSS feeds, Google Sheets, and GitHub Actions.
+![Internship](https://img.shields.io/badge/IBM_PBEL-GenAI_Internship-054ADA?style=flat-square)
+![Status](https://img.shields.io/badge/Automation-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Deployment](https://img.shields.io/badge/Web_Server-Not_Deployed-lightgrey?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)
+
+Automated multi-user Telegram news bot built during the **IBM PBEL Generative AI Internship**, powered by public RSS feeds, Google Sheets, and GitHub Actions.
 
 ## Features
 - Fetches fresh headlines from trusted RSS feeds (Hindustan Times, NDTV, BBC, Reuters, TechCrunch, ESPN, and more) — no third-party news API required.
@@ -26,4 +31,4 @@ python daily_news_bot.py
 ```
 
 ## Deployment Status
-**Not deployed as a web server** (runs automatically on a schedule via GitHub Actions; `webhook_app.py` can be hosted separately for new subscriber onboarding).
+**Not deployed as a web server** (runs automatically on a schedule via GitHub Actions; `webhook_app.py` can be hosted separately for subscriber onboarding).
